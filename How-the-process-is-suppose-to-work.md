@@ -7,3 +7,5 @@ Other mentors should not be able to see communication.
 Mentor form is all text.
 
 The whole thing strangely sounds exactly like a ticketing system.
+
+A mentor only has one trainee.
